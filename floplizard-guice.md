@@ -32,10 +32,10 @@ Add guice support to the application:
 ```java
 @Override
 public void initialize(final Bootstrap<AppConfiguration> bootstrap) {
-  final GuiceBundle<AppConfiguration> guiceBundle = GuiceBundle
-      .defaultBuilder(AppConfiguration.class)
-      .modules(...)
-      .build();
+  final GuiceBundle<AppConfiguration> guiceBundle = 
+      GuiceBundle.defaultBuilder(AppConfiguration.class)
+          .modules(...)
+          .build();
 
   bootstrap.addBundle(guiceBundle);
 }
